@@ -1,0 +1,664 @@
+{
+  "list": "apartment",
+  "title": "Awesome Apartment Hunting",
+  "description": "A curated list of tools and resources for renting an apartment in the United States: search, neighborhoods, qualification, leases, insurance, moving, and more.",
+  "fless": {
+    "disclosure": "This list is maintained by Fless (https://fless.io), a better way to apartment hunt. You will see our tool listed in a few categories where it genuinely competes.",
+    "highlight": {
+      "name": "Fless",
+      "url": "https://fless.io",
+      "blurb": "Fless runs your apartment hunt for you: enter budget, bedrooms, move-in date, must-have amenities, and the places you need to live near, and Fless filters every building in the city against your criteria, then emails the buildings on your behalf and tracks replies, tours, and virtual tours in one dashboard. Median rents, WalkRating scores, and neighborhood data are public without an account."
+    }
+  },
+  "categories": [
+    {
+      "id": "search-listings",
+      "name": "Search & Listings",
+      "intro": "Apartment search engines and listing sites, from national portals to cost-comparison tools.",
+      "entries": [
+        {
+          "name": "Fless",
+          "url": "https://fless.io",
+          "desc": "Criteria-driven apartment hunts: budget, POIs, and amenities in; matched buildings, outreach emails, and tour tracking out.",
+          "ours": true
+        },
+        {
+          "name": "Apartments.com",
+          "url": "https://www.apartments.com",
+          "desc": "The largest US apartment listing site, with floorplans, pricing, and availability."
+        },
+        {
+          "name": "Zillow Rentals",
+          "url": "https://www.zillow.com/apartments/",
+          "desc": "Rental search with the deepest inventory, including houses, condos, and apartments."
+        },
+        {
+          "name": "HotPads",
+          "url": "https://hotpads.com",
+          "desc": "Map-first rental search built for exploring neighborhoods visually."
+        },
+        {
+          "name": "Zumper",
+          "url": "https://www.zumper.com",
+          "desc": "Apartment and house rental search with instant application and rent alerts."
+        },
+        {
+          "name": "Rent.com",
+          "url": "https://www.rent.com",
+          "desc": "Rental listings with rewards for signing a lease through the platform."
+        },
+        {
+          "name": "Redfin Rentals",
+          "url": "https://www.redfin.com/rentals",
+          "desc": "Rental search from Redfin, strong in larger buildings and competitive markets."
+        },
+        {
+          "name": "Realtor.com Rentals",
+          "url": "https://www.realtor.com/apartments",
+          "desc": "Rental listings powered by the MLS, with houses and apartments from realtors."
+        },
+        {
+          "name": "Craigslist Housing",
+          "url": "https://www.craigslist.org",
+          "desc": "The classic local-classifieds rental source; high noise, but unique private-landlord listings."
+        },
+        {
+          "name": "Facebook Marketplace Rentals",
+          "url": "https://www.facebook.com/marketplace/category/propertyrentals",
+          "desc": "Local rental listings with landlord profiles visible; useful for by-owner units."
+        },
+        {
+          "name": "RentCompare",
+          "url": "https://rentcompare.app",
+          "desc": "All-in apartment cost comparison tool that factors fees, concessions, and total lease cost."
+        }
+      ]
+    },
+    {
+      "id": "building-types",
+      "name": "Building Types",
+      "intro": "Understand what you are renting: building styles, affordable housing programs, 55+ communities, and single-family rental operators.",
+      "entries": [
+        {
+          "name": "HUD Resource Locator",
+          "url": "https://resources.hud.gov",
+          "desc": "Official US Housing and Urban Development tool for finding subsidized and affordable housing near an address."
+        },
+        {
+          "name": "Affordable Housing Online",
+          "url": "https://www.affordablehousingonline.com",
+          "desc": "Searchable database of income-restricted (LIHTC) apartments, Section 8 waiting lists, and income limits by city."
+        },
+        {
+          "name": "After55",
+          "url": "https://www.after55.com",
+          "desc": "Rental search built for 55+ and senior apartment communities across the US."
+        },
+        {
+          "name": "Invitation Homes",
+          "url": "https://www.invitationhomes.com",
+          "desc": "Single-family rental homes for lease in major US metros, professionally managed."
+        },
+        {
+          "name": "Progress Residential",
+          "url": "https://www.progressresidential.com",
+          "desc": "One of the largest single-family rental operators, with online leasing and maintenance."
+        },
+        {
+          "name": "AMH",
+          "url": "https://www.amh.com",
+          "desc": "Single-family rental homes across the southeastern and southwestern US."
+        },
+        {
+          "name": "ApartmentGuide Blog",
+          "url": "https://www.apartmentguide.com/blog/",
+          "desc": "Renter-focused explainers on apartment types, floorplan styles, and leasing terms."
+        }
+      ]
+    },
+    {
+      "id": "neighborhood-data",
+      "name": "Neighborhood Data (Stats & Crime)",
+      "intro": "Numbers before you fall in love with a block: demographics, crime statistics, and walkability scores.",
+      "entries": [
+        {
+          "name": "Fless City Data",
+          "url": "https://fless.io/city/arlington",
+          "desc": "Public neighborhood pages with median rents, WalkRating scores, and POI data for 16 US cities; no account needed.",
+          "ours": true
+        },
+        {
+          "name": "NeighborhoodScout",
+          "url": "https://www.neighborhoodscout.com",
+          "desc": "Neighborhood-level crime rates, demographics, and school data for nearly every US address."
+        },
+        {
+          "name": "AreaVibes",
+          "url": "https://www.areavibes.com",
+          "desc": "Livability scores by neighborhood, with crime, cost of living, and amenity breakdowns."
+        },
+        {
+          "name": "Niche",
+          "url": "https://www.niche.com/places-to-live/",
+          "desc": "Grades for neighborhoods and cities from public data and resident reviews."
+        },
+        {
+          "name": "City-Data",
+          "url": "http://www.city-data.com",
+          "desc": "Deep city and ZIP-level statistics: crime, income, housing, and famously active local forums."
+        },
+        {
+          "name": "CrimeScore",
+          "url": "https://crimescore.io",
+          "desc": "Neighborhood safety maps and crime reports with an API."
+        },
+        {
+          "name": "SpotCrime",
+          "url": "https://spotcrime.com",
+          "desc": "Map-based incident reports from police logs, searchable by address."
+        },
+        {
+          "name": "Walk Score",
+          "url": "https://www.walkscore.com",
+          "desc": "Walk Score, Transit Score, and Bike Score for any US address."
+        },
+        {
+          "name": "Census Bureau QuickFacts",
+          "url": "https://www.census.gov/quickfacts/",
+          "desc": "Authoritative population, income, and housing statistics down to county and city level."
+        }
+      ]
+    },
+    {
+      "id": "things-to-do",
+      "name": "Neighborhood Things To Do & See",
+      "intro": "Scout the lifestyle, not just the square footage: restaurants, events, parks, and local flavor.",
+      "entries": [
+        {
+          "name": "Yelp",
+          "url": "https://www.yelp.com",
+          "desc": "The default for restaurant, bar, and local-business reviews by neighborhood."
+        },
+        {
+          "name": "TripAdvisor",
+          "url": "https://www.tripadvisor.com",
+          "desc": "Attractions, tours, and restaurants with a traveler's-eye view of a city."
+        },
+        {
+          "name": "Eventbrite",
+          "url": "https://www.eventbrite.com",
+          "desc": "Local events, classes, and meetups, searchable by city and date."
+        },
+        {
+          "name": "Atlas Obscura",
+          "url": "https://www.atlasobscura.com",
+          "desc": "Unusual local sights and hidden gems, crowdsourced worldwide."
+        },
+        {
+          "name": "AllTrails",
+          "url": "https://www.alltrails.com",
+          "desc": "Trail maps and reviews for parks and greenways near a potential neighborhood."
+        },
+        {
+          "name": "Nextdoor",
+          "url": "https://nextdoor.com",
+          "desc": "Hyperlocal neighborhood social network; a raw feed of what neighbors care and complain about."
+        },
+        {
+          "name": "Time Out",
+          "url": "https://www.timeout.com",
+          "desc": "City guides for food, culture, and events in major US metros."
+        },
+        {
+          "name": "Patch",
+          "url": "https://patch.com",
+          "desc": "Hyperlocal news and events for US towns and neighborhoods."
+        }
+      ]
+    },
+    {
+      "id": "employers-relocation",
+      "name": "Employers & Relocation",
+      "intro": "Moving for work? Employer directories, salary math, and cost-of-living comparisons.",
+      "entries": [
+        {
+          "name": "BLS Metro Employment Data",
+          "url": "https://www.bls.gov/oes/",
+          "desc": "Occupational Employment and Wage Statistics by metro area, the authoritative source."
+        },
+        {
+          "name": "Largest Employers Index",
+          "url": "https://largestemployers.org",
+          "desc": "Index of the largest employers for US cities, useful when relocating for work."
+        },
+        {
+          "name": "Largest.org",
+          "url": "https://largest.org",
+          "desc": "Ranked profiles of the largest organizations by industry and geography."
+        },
+        {
+          "name": "Business Journals Book of Lists",
+          "url": "https://www.bizjournals.com",
+          "desc": "Annual largest-employers and top-companies lists for dozens of US metros."
+        },
+        {
+          "name": "Salary.com",
+          "url": "https://www.salary.com",
+          "desc": "Salary benchmarks and cost-of-living planning calculators."
+        },
+        {
+          "name": "Numbeo Cost of Living",
+          "url": "https://www.numbeo.com/cost-of-living/",
+          "desc": "Crowdsourced cost-of-living comparison between any two cities, item by item."
+        },
+        {
+          "name": "BestPlaces",
+          "url": "https://www.bestplaces.net",
+          "desc": "City comparison tools for cost of living, crime, climate, and commute."
+        }
+      ]
+    },
+    {
+      "id": "landlord-reviews",
+      "name": "Landlords & Building Reviews",
+      "intro": "Vet who you will actually rent from before signing.",
+      "entries": [
+        {
+          "name": "ApartmentRatings",
+          "url": "https://www.apartmentratings.com",
+          "desc": "Resident reviews and ratings for apartment communities nationwide."
+        },
+        {
+          "name": "Who Owns What (NYC)",
+          "url": "https://whoownswhat.justfix.org",
+          "desc": "Look up every building a NYC landlord owns, linked to violations; the model for ownership transparency."
+        },
+        {
+          "name": "ReviewMyLandlord",
+          "url": "https://www.reviewmylandlord.com",
+          "desc": "Landlord and apartment reviews by renters, searchable by address."
+        },
+        {
+          "name": "Better Business Bureau",
+          "url": "https://www.bbb.org",
+          "desc": "Business profiles, complaint histories, and accreditation ratings for property managers."
+        },
+        {
+          "name": "Trustpilot",
+          "url": "https://www.trustpilot.com",
+          "desc": "Consumer reviews of property management companies and rental services."
+        },
+        {
+          "name": "NARPM Directory",
+          "url": "https://www.narpm.org",
+          "desc": "Find certified residential property management professionals by location."
+        }
+      ]
+    },
+    {
+      "id": "leasing-process",
+      "name": "Understanding the Leasing Process",
+      "intro": "From application to walkthrough: how leasing actually works, and what the law says state by state.",
+      "entries": [
+        {
+          "name": "iPropertyManagement State Laws",
+          "url": "https://ipropertymanagement.com/laws/",
+          "desc": "Landlord-tenant law reference for all 50 states: deposits, notices, and eviction rules."
+        },
+        {
+          "name": "Nolo Renters' Rights",
+          "url": "https://www.nolo.com/legal-encyclopedia/renters-rights",
+          "desc": "Plain-English legal guides on leases, deposits, privacy, and repairs."
+        },
+        {
+          "name": "Justia Tenant Rights",
+          "url": "https://www.justia.com",
+          "desc": "Free legal information and lawyer directories, including tenant rights by state."
+        },
+        {
+          "name": "HUD Rental Assistance",
+          "url": "https://www.hud.gov/topics/rental_assistance",
+          "desc": "Official federal programs: vouchers, subsidized housing, and tenant protections."
+        },
+        {
+          "name": "RentCafe Renter Guides",
+          "url": "https://www.rentcafe.com/blog/",
+          "desc": "Practical walkthroughs of the renting process for first-time renters."
+        }
+      ]
+    },
+    {
+      "id": "rental-qualification",
+      "name": "Rental Qualification: Credit, Income & Guarantors",
+      "intro": "What landlords require, and how to qualify: credit scores, income ratios, and guarantor/default-insurance services.",
+      "entries": [
+        {
+          "name": "TheGuarantors",
+          "url": "https://theguarantors.com",
+          "desc": "Lease guaranty and deposit insurance that qualifies renters who fall short on credit or income."
+        },
+        {
+          "name": "Insurent",
+          "url": "https://www.insurent.com",
+          "desc": "Lease guaranty service accepted by major landlords, common in NYC and other big metros."
+        },
+        {
+          "name": "Leap Easy",
+          "url": "https://leapeasy.com",
+          "desc": "Guarantor and co-sign service aimed at students, international renters, and thin credit files."
+        },
+        {
+          "name": "Nationwide Guarantors",
+          "url": "https://nationwideguarantors.com",
+          "desc": "Third-party guarantor service for renters with bad or no credit."
+        },
+        {
+          "name": "Credit Karma",
+          "url": "https://www.creditkarma.com",
+          "desc": "Free credit scores and reports; check what landlords will see before you apply."
+        },
+        {
+          "name": "AnnualCreditReport.com",
+          "url": "https://annualcreditreport.com",
+          "desc": "The official free credit report source; see exactly what landlords pull before you apply."
+        },
+        {
+          "name": "RentSpree",
+          "url": "https://www.rentspree.com",
+          "desc": "One reusable rental application with credit and background checks you control."
+        },
+        {
+          "name": "MySmartMove",
+          "url": "https://www.mysmartmove.com",
+          "desc": "TransUnion tenant screening explained from both renter and landlord sides."
+        }
+      ]
+    },
+    {
+      "id": "lease-review",
+      "name": "Lease Contract Review",
+      "intro": "Read before you sign. AI reviewers and legal services that surface the clauses that matter. (Tip: general AI assistants like ChatGPT or Gemini also give a useful first pass when you paste your lease.)",
+      "entries": [
+        {
+          "name": "LeaseLenses",
+          "url": "https://leaselenses.com",
+          "desc": "AI lease review for renters that flags risky clauses, fees, and oddities in plain English."
+        },
+        {
+          "name": "LeaseGuard.ai",
+          "url": "https://leaseguard.ai",
+          "desc": "AI lease review with a risk report for renters before signing."
+        },
+        {
+          "name": "Lease AI",
+          "url": "https://leaseai.net",
+          "desc": "Free AI lease analyzer that spots hidden fees and risky clauses."
+        },
+        {
+          "name": "Rocket Lawyer",
+          "url": "https://www.rocketlawyer.com",
+          "desc": "Document review and on-call attorneys for lease questions."
+        },
+        {
+          "name": "LegalZoom",
+          "url": "https://www.legalzoom.com",
+          "desc": "Legal plans and attorney review services, including lease agreements."
+        },
+        {
+          "name": "LawDepot",
+          "url": "https://www.lawdepot.com",
+          "desc": "State-specific lease templates and related rental documents."
+        }
+      ]
+    },
+    {
+      "id": "rent-market-data",
+      "name": "Rent Market Data",
+      "intro": "Know the market before you negotiate: rent estimators and market reports.",
+      "entries": [
+        {
+          "name": "Rentometer",
+          "url": "https://www.rentometer.com",
+          "desc": "Long-running rent estimate tool for a specific address or ZIP, with comps."
+        },
+        {
+          "name": "Zillow Observed Rent Index",
+          "url": "https://www.zillow.com/research/data/",
+          "desc": "Downloadable market-level rent indices and research from Zillow."
+        },
+        {
+          "name": "ApartmentAdvisor Market Reports",
+          "url": "https://www.apartmentadvisor.com",
+          "desc": "Metro-level rent reports and price-per-square-foot trend data."
+        },
+        {
+          "name": "ApartmentList Rent Research",
+          "url": "https://www.apartmentlist.com/research",
+          "desc": "Monthly rent reports and year-over-year trends for major US metros."
+        },
+        {
+          "name": "HUD Fair Market Rents",
+          "url": "https://www.huduser.gov/portal/datasets/fmr.html",
+          "desc": "Official fair market rent data by metro and bedroom count."
+        },
+        {
+          "name": "RentDataNow",
+          "url": "https://rentdatanow.com",
+          "desc": "Rent price data for thousands of US cities and ZIP codes."
+        }
+      ]
+    },
+    {
+      "id": "renters-insurance",
+      "name": "Renters Insurance",
+      "intro": "Most leases require it; comparison tools keep it cheap.",
+      "entries": [
+        {
+          "name": "The Zebra",
+          "url": "https://www.thezebra.com/renters-insurance/",
+          "desc": "Quote comparison across many carriers in a couple of minutes."
+        },
+        {
+          "name": "Insurify",
+          "url": "https://insurify.com/renters-insurance/",
+          "desc": "Real quote comparisons without endless phone calls."
+        },
+        {
+          "name": "MoneyGeek",
+          "url": "https://www.moneygeek.com/insurance/renters/",
+          "desc": "Data-driven renters insurance rankings and cost guides."
+        },
+        {
+          "name": "Lemonade",
+          "url": "https://www.lemonade.com",
+          "desc": "App-first renters insurance with instant policies and charitable giveback."
+        },
+        {
+          "name": "Jetty",
+          "url": "https://www.jetty.com",
+          "desc": "Renters insurance plus deposit alternatives accepted by large landlords."
+        },
+        {
+          "name": "State Farm Renters",
+          "url": "https://www.statefarm.com/insurance/renters",
+          "desc": "Big-brand renters policies and bundling; a common landlord-required insurer."
+        }
+      ]
+    },
+    {
+      "id": "utilities-internet",
+      "name": "Utilities & Internet Setup",
+      "intro": "Get the lights and Wi-Fi on before move-in day.",
+      "entries": [
+        {
+          "name": "FCC Broadband Map",
+          "url": "https://broadbandmap.fcc.gov",
+          "desc": "The official US map of every internet provider and technology at an address."
+        },
+        {
+          "name": "BroadbandNow",
+          "url": "https://broadbandnow.com",
+          "desc": "ISP availability and real-price comparison by ZIP code."
+        },
+        {
+          "name": "HighSpeedInternet.com",
+          "url": "https://www.highspeedinternet.com",
+          "desc": "Provider search with speeds, prices, and customer satisfaction surveys."
+        },
+        {
+          "name": "InMyArea",
+          "url": "https://www.inmyarea.com",
+          "desc": "Internet, TV, and utility availability lookup for a new address."
+        },
+        {
+          "name": "Utilities For My Home",
+          "url": "https://utilitiesformyhome.com",
+          "desc": "Moving utilities checklist covering transfer, cancel, and connect steps."
+        }
+      ]
+    },
+    {
+      "id": "sublets-short-term",
+      "name": "Sublets & Short-Term",
+      "intro": "Between leases or testing a city: sublets, furnished month-to-month, and corporate housing.",
+      "entries": [
+        {
+          "name": "Furnished Finder",
+          "url": "https://www.furnishedfinder.com",
+          "desc": "Furnished monthly housing, built for travel nurses; no booking fees."
+        },
+        {
+          "name": "Airbnb Sublets",
+          "url": "https://www.airbnb.com/sublets",
+          "desc": "Sublet and monthly-stay search with the largest short-term inventory."
+        },
+        {
+          "name": "CorporateHousing.com",
+          "url": "https://www.corporatehousing.com",
+          "desc": "Aggregator for furnished corporate apartments by city and length of stay."
+        },
+        {
+          "name": "Corporate Housing by Owner",
+          "url": "https://www.corporatehousingbyowner.com",
+          "desc": "Book furnished monthly rentals directly from owners."
+        },
+        {
+          "name": "Blueground",
+          "url": "https://www.blueground.com",
+          "desc": "Design-furnished apartments with flexible one-month-plus leases in major US cities."
+        },
+        {
+          "name": "Landing",
+          "url": "https://www.hellolanding.com",
+          "desc": "Membership-based flexible furnished apartments across US cities."
+        }
+      ]
+    },
+    {
+      "id": "roommate",
+      "name": "Roommate & Shared Housing",
+      "intro": "Split the rent with someone you can actually live with.",
+      "entries": [
+        {
+          "name": "Roomies",
+          "url": "https://www.roomies.com",
+          "desc": "Free roommate and room-for-rent listings, no middleman fees."
+        },
+        {
+          "name": "Roommates.com",
+          "url": "https://www.roommates.com",
+          "desc": "Profile-matching roommate search with identity verification options."
+        },
+        {
+          "name": "SpareRoom",
+          "url": "https://www.spareroom.com",
+          "desc": "Roommate and room-rental search with a strong US big-city presence."
+        },
+        {
+          "name": "Roomster",
+          "url": "https://www.roomster.com",
+          "desc": "Roommate and rental search with app-first matching and verified listings."
+        },
+        {
+          "name": "iRoomIt",
+          "url": "https://www.iroomit.com",
+          "desc": "Roommate matching with background-check integration."
+        }
+      ]
+    },
+    {
+      "id": "moving-logistics",
+      "name": "Moving & Logistics",
+      "intro": "Address changes, movers, trucks, and the checklist that keeps it sane.",
+      "entries": [
+        {
+          "name": "USPS Change of Address",
+          "url": "https://www.usps.com/move/",
+          "desc": "The official USPS forwarding and address-change wizard; do this first."
+        },
+        {
+          "name": "U-Haul",
+          "url": "https://www.uhaul.com",
+          "desc": "Truck and trailer rentals, self-storage, and moving supplies."
+        },
+        {
+          "name": "Unpakt",
+          "url": "https://www.unpakt.com",
+          "desc": "Compare binding moving-company quotes and book online."
+        },
+        {
+          "name": "HireAHelper",
+          "url": "https://www.hireahelper.com",
+          "desc": "Marketplace for loading, unloading, and driving help with real reviews."
+        },
+        {
+          "name": "MovingHelp",
+          "url": "https://www.movinghelp.com",
+          "desc": "U-Haul's marketplace for local movers by the hour."
+        },
+        {
+          "name": "Moving.com",
+          "url": "https://www.moving.com",
+          "desc": "Moving-company quotes, checklists, and city moving guides."
+        },
+        {
+          "name": "TaskRabbit",
+          "url": "https://www.taskrabbit.com",
+          "desc": "Book same-day help for furniture assembly and heavy lifting."
+        }
+      ]
+    },
+    {
+      "id": "communities-forums",
+      "name": "Communities & Forums",
+      "intro": "Ask the people who have rented before you.",
+      "entries": [
+        {
+          "name": "r/Apartments",
+          "url": "https://www.reddit.com/r/Apartments/",
+          "desc": "Active subreddit for apartment hunting questions, lease issues, and renter wins."
+        },
+        {
+          "name": "r/Renting",
+          "url": "https://www.reddit.com/r/Renting/",
+          "desc": "Renting-focused community for advice on landlords, deposits, and disputes."
+        },
+        {
+          "name": "Tenants Together",
+          "url": "https://www.tenantstogether.org",
+          "desc": "California-based national tenants' rights organization with guides and hotlines."
+        },
+        {
+          "name": "TenantShield Legal Aid Directory",
+          "url": "https://tenantshield.us",
+          "desc": "Free directory of tenant legal aid resources by state."
+        },
+        {
+          "name": "City-Data Forums",
+          "url": "http://www.city-data.com/forum/",
+          "desc": "Old-school but dense local knowledge: neighborhood advice from actual residents."
+        }
+      ]
+    }
+  ]
+}

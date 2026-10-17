@@ -1,0 +1,67 @@
+name: Suggest a tool or resource
+description: Propose an addition to Awesome Apartment Hunting
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Before you file, please skim [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md) -
+        US-relevant, live link, one-line factual description, one category.
+  - type: input
+    id: name
+    attributes:
+      label: Tool or resource name
+      placeholder: e.g. Rentometer
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Search & Listings
+        - Building Types
+        - Neighborhood Data (Stats & Crime)
+        - Neighborhood Things To Do & See
+        - Employers & Relocation
+        - Landlords & Building Reviews
+        - Understanding the Leasing Process
+        - Rental Qualification: Credit, Income & Guarantors
+        - Lease Contract Review
+        - Rent Market Data
+        - Renters Insurance
+        - Utilities & Internet Setup
+        - Sublets & Short-Term
+        - Roommate & Shared Housing
+        - Moving & Logistics
+        - Communities & Forums
+        - (new category - explain below)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: One-line description
+      description: What it does + who it is for. Factual, no marketing.
+      placeholder: e.g. Rent estimates and comps for any US address or ZIP.
+    validations:
+      required: true
+  - type: checkboxes
+    id: selfpromo
+    attributes:
+      label: Is this your own project?
+      options:
+        - label: Yes, I am affiliated with this tool (that is fine - just disclose it)
+          required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Pricing (free/freemium/paid), why it belongs in that category, etc.
