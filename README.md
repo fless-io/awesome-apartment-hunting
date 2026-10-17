@@ -1,15 +1,13 @@
-# Awesome Apartment Hunting
-
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+# Awesome Apartment Hunting [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 *A curated list of tools and resources for renting an apartment in the United States: search, neighborhoods, qualification, leases, insurance, moving, and more.*
 
 <details>
-<summary><strong>Our project: Fless (https://fless.io)</strong></summary>
+<summary><strong>Our project: Fless (`https://fless.io`)</strong></summary>
 
 > Fless runs your apartment hunt for you: enter budget, bedrooms, move-in date, must-have amenities, and the places you need to live near, and Fless filters every building in the city against your criteria, then emails the buildings on your behalf and tracks replies, tours, and virtual tours in one dashboard. Median rents, WalkRating scores, and neighborhood data are public without an account.
 
-> *Disclosure: This list is maintained by Fless (https://fless.io), a better way to apartment hunt. You will see our tool listed in a few categories where it genuinely competes.*
+> *Disclosure: the maintainers of this list are affiliated with the highlighted project.*
 
 </details>
 
@@ -72,7 +70,7 @@ Numbers before you fall in love with a block: demographics, crime statistics, an
 - [NeighborhoodScout](https://www.neighborhoodscout.com) - Neighborhood-level crime rates, demographics, and school data for nearly every US address.
 - [Niche](https://www.niche.com/places-to-live/) - Grades for neighborhoods and cities from public data and resident reviews.
 - [SpotCrime](https://spotcrime.com) - Map-based incident reports from police logs, searchable by address.
-- [Walk Score](https://www.walkscore.com) - Walk Score, Transit Score, and Bike Score for any US address.
+- [Walk Score](https://www.walkscore.com) - Walkability, transit, and bike scores for any US address.
 
 ## Neighborhood Things To Do & See
 
@@ -221,10 +219,6 @@ Ask the people who have rented before you.
 
 ## Contributing
 
-Found a great tool or resource that is missing? Please [suggest it](https://github.com/fless-io/awesome-apartment-hunting/issues/new?template=suggest-tool.yml) or open a pull request - see [CONTRIBUTING.md](CONTRIBUTING.md).
+Found a great tool or resource that is missing? Please [suggest it](https://github.com/fless-io/awesome-apartment-hunting/issues/new?template=suggest-tool.yml) or open a pull request - see [CONTRIBUTING.md](CONTRIBUTING.md). Content is licensed [CC BY 4.0](LICENSE).
 
 Dead links are pruned periodically; every entry here was verified live at publish time.
-
-## License
-
-[CC BY 4.0](LICENSE)

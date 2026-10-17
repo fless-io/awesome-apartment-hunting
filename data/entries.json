@@ -160,7 +160,7 @@
         {
           "name": "Walk Score",
           "url": "https://www.walkscore.com",
-          "desc": "Walk Score, Transit Score, and Bike Score for any US address."
+          "desc": "Walkability, transit, and bike scores for any US address."
         },
         {
           "name": "Census Bureau QuickFacts",
