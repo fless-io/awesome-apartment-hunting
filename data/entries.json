@@ -71,6 +71,21 @@
           "name": "RentCompare",
           "url": "https://rentcompare.app",
           "desc": "All-in apartment cost comparison tool that factors fees, concessions, and total lease cost."
+        },
+        {
+          "name": "Apartment List",
+          "url": "https://www.apartmentlist.com",
+          "desc": "Quiz-matched apartment search with national coverage and rent price guidance."
+        },
+        {
+          "name": "StreetEasy",
+          "url": "https://streeteasy.com",
+          "desc": "New York City's dominant rental search, with listings and market history."
+        },
+        {
+          "name": "RentCafe",
+          "url": "https://www.rentcafe.com/",
+          "desc": "Yardi's property-direct rental platform: listings and renter guides by city."
         }
       ]
     },
@@ -227,16 +242,6 @@
           "desc": "Occupational Employment and Wage Statistics by metro area, the authoritative source."
         },
         {
-          "name": "Largest Employers Index",
-          "url": "https://largestemployers.org",
-          "desc": "Index of the largest employers for US cities, useful when relocating for work."
-        },
-        {
-          "name": "Largest.org",
-          "url": "https://largest.org",
-          "desc": "Ranked profiles of the largest organizations by industry and geography."
-        },
-        {
           "name": "Business Journals Book of Lists",
           "url": "https://www.bizjournals.com",
           "desc": "Annual largest-employers and top-companies lists for dozens of US metros."
@@ -292,6 +297,11 @@
           "name": "NARPM Directory",
           "url": "https://www.narpm.org",
           "desc": "Find certified residential property management professionals by location."
+        },
+        {
+          "name": "OpenIgloo",
+          "url": "https://openigloo.com",
+          "desc": "Landlord and building reviews from renters before you sign."
         }
       ]
     },
@@ -375,25 +385,32 @@
       ]
     },
     {
+      "id": "rent-reporting",
+      "name": "Rent Reporting & Credit Building",
+      "intro": "On-time rent can build your credit; these services report it to the bureaus.",
+      "entries": [
+        {
+          "name": "Boom",
+          "url": "https://www.boompay.app/renters",
+          "desc": "Reports on-time rent to all three bureaus; $5/mo plus past-rent add-on."
+        },
+        {
+          "name": "RentReporters",
+          "url": "https://rentreporters.com",
+          "desc": "Rent reporting to all three bureaus; signup fee plus monthly or annual plan."
+        },
+        {
+          "name": "Self",
+          "url": "https://www.self.inc",
+          "desc": "Free basic rent reporting to the bureaus; premium plans add utilities."
+        }
+      ]
+    },
+    {
       "id": "lease-review",
       "name": "Lease Contract Review",
       "intro": "Read before you sign. AI reviewers and legal services that surface the clauses that matter. (Tip: general AI assistants like ChatGPT or Gemini also give a useful first pass when you paste your lease.)",
       "entries": [
-        {
-          "name": "LeaseLenses",
-          "url": "https://leaselenses.com",
-          "desc": "AI lease review for renters that flags risky clauses, fees, and oddities in plain English."
-        },
-        {
-          "name": "LeaseGuard.ai",
-          "url": "https://leaseguard.ai",
-          "desc": "AI lease review with a risk report for renters before signing."
-        },
-        {
-          "name": "Lease AI",
-          "url": "https://leaseai.net",
-          "desc": "Free AI lease analyzer that spots hidden fees and risky clauses."
-        },
         {
           "name": "Rocket Lawyer",
           "url": "https://www.rocketlawyer.com",
@@ -408,6 +425,16 @@
           "name": "LawDepot",
           "url": "https://www.lawdepot.com",
           "desc": "State-specific lease templates and related rental documents."
+        },
+        {
+          "name": "Agreemint",
+          "url": "https://agreemint.ai",
+          "desc": "AI lease audit for tenants: fees, red flags, and state-law checks. Free tier."
+        },
+        {
+          "name": "TheLeaseCheck",
+          "url": "https://theleasecheck.com",
+          "desc": "Upload your lease for a 0-100 friendliness score and red flags; first lease free."
         }
       ]
     },
@@ -440,11 +467,6 @@
           "name": "HUD Fair Market Rents",
           "url": "https://www.huduser.gov/portal/datasets/fmr.html",
           "desc": "Official fair market rent data by metro and bedroom count."
-        },
-        {
-          "name": "RentDataNow",
-          "url": "https://rentdatanow.com",
-          "desc": "Rent price data for thousands of US cities and ZIP codes."
         }
       ]
     },
@@ -504,16 +526,6 @@
           "name": "HighSpeedInternet.com",
           "url": "https://www.highspeedinternet.com",
           "desc": "Provider search with speeds, prices, and customer satisfaction surveys."
-        },
-        {
-          "name": "InMyArea",
-          "url": "https://www.inmyarea.com",
-          "desc": "Internet, TV, and utility availability lookup for a new address."
-        },
-        {
-          "name": "Utilities For My Home",
-          "url": "https://utilitiesformyhome.com",
-          "desc": "Moving utilities checklist covering transfer, cancel, and connect steps."
         }
       ]
     },
@@ -580,9 +592,9 @@
           "desc": "Roommate and rental search with app-first matching and verified listings."
         },
         {
-          "name": "iRoomIt",
-          "url": "https://www.iroomit.com",
-          "desc": "Roommate matching with background-check integration."
+          "name": "Splitwise",
+          "url": "https://www.splitwise.com",
+          "desc": "Split rent, deposits, and shared-home expenses; the standard roommate ledger."
         }
       ]
     },

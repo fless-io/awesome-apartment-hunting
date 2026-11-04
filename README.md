@@ -21,6 +21,7 @@
 - [Landlords & Building Reviews](#landlords--building-reviews)
 - [Understanding the Leasing Process](#understanding-the-leasing-process)
 - [Rental Qualification: Credit, Income & Guarantors](#rental-qualification-credit-income--guarantors)
+- [Rent Reporting & Credit Building](#rent-reporting--credit-building)
 - [Lease Contract Review](#lease-contract-review)
 - [Rent Market Data](#rent-market-data)
 - [Renters Insurance](#renters-insurance)
@@ -34,6 +35,7 @@
 
 Apartment search engines and listing sites, from national portals to cost-comparison tools.
 
+- [Apartment List](https://www.apartmentlist.com) - Quiz-matched apartment search with national coverage and rent price guidance.
 - [Apartments.com](https://www.apartments.com) - The largest US apartment listing site, with floorplans, pricing, and availability.
 - [Craigslist Housing](https://www.craigslist.org) - The classic local-classifieds rental source; high noise, but unique private-landlord listings.
 - [Facebook Marketplace Rentals](https://www.facebook.com/marketplace/category/propertyrentals) - Local rental listings with landlord profiles visible; useful for by-owner units.
@@ -42,7 +44,9 @@ Apartment search engines and listing sites, from national portals to cost-compar
 - [Realtor.com Rentals](https://www.realtor.com/apartments) - Rental listings powered by the MLS, with houses and apartments from realtors.
 - [Redfin Rentals](https://www.redfin.com/rentals) - Rental search from Redfin, strong in larger buildings and competitive markets.
 - [Rent.com](https://www.rent.com) - Rental listings with rewards for signing a lease through the platform.
+- [RentCafe](https://www.rentcafe.com/) - Yardi's property-direct rental platform: listings and renter guides by city.
 - [RentCompare](https://rentcompare.app) - All-in apartment cost comparison tool that factors fees, concessions, and total lease cost.
+- [StreetEasy](https://streeteasy.com) - New York City's dominant rental search, with listings and market history.
 - [Zillow Rentals](https://www.zillow.com/apartments/) - Rental search with the deepest inventory, including houses, condos, and apartments.
 - [Zumper](https://www.zumper.com) - Apartment and house rental search with instant application and rent alerts.
 
@@ -92,8 +96,6 @@ Moving for work? Employer directories, salary math, and cost-of-living compariso
 - [BestPlaces](https://www.bestplaces.net) - City comparison tools for cost of living, crime, climate, and commute.
 - [BLS Metro Employment Data](https://www.bls.gov/oes/) - Occupational Employment and Wage Statistics by metro area, the authoritative source.
 - [Business Journals Book of Lists](https://www.bizjournals.com) - Annual largest-employers and top-companies lists for dozens of US metros.
-- [Largest Employers Index](https://largestemployers.org) - Index of the largest employers for US cities, useful when relocating for work.
-- [Largest.org](https://largest.org) - Ranked profiles of the largest organizations by industry and geography.
 - [Numbeo Cost of Living](https://www.numbeo.com/cost-of-living/) - Crowdsourced cost-of-living comparison between any two cities, item by item.
 - [Salary.com](https://www.salary.com) - Salary benchmarks and cost-of-living planning calculators.
 
@@ -104,6 +106,7 @@ Vet who you will actually rent from before signing.
 - [ApartmentRatings](https://www.apartmentratings.com) - Resident reviews and ratings for apartment communities nationwide.
 - [Better Business Bureau](https://www.bbb.org) - Business profiles, complaint histories, and accreditation ratings for property managers.
 - [NARPM Directory](https://www.narpm.org) - Find certified residential property management professionals by location.
+- [OpenIgloo](https://openigloo.com) - Landlord and building reviews from renters before you sign.
 - [ReviewMyLandlord](https://www.reviewmylandlord.com) - Landlord and apartment reviews by renters, searchable by address.
 - [Trustpilot](https://www.trustpilot.com) - Consumer reviews of property management companies and rental services.
 - [Who Owns What (NYC)](https://whoownswhat.justfix.org) - Look up every building a NYC landlord owns, linked to violations; the model for ownership transparency.
@@ -131,16 +134,23 @@ What landlords require, and how to qualify: credit scores, income ratios, and gu
 - [RentSpree](https://www.rentspree.com) - One reusable rental application with credit and background checks you control.
 - [TheGuarantors](https://theguarantors.com) - Lease guaranty and deposit insurance that qualifies renters who fall short on credit or income.
 
+## Rent Reporting & Credit Building
+
+On-time rent can build your credit; these services report it to the bureaus.
+
+- [Boom](https://www.boompay.app/renters) - Reports on-time rent to all three bureaus; $5/mo plus past-rent add-on.
+- [RentReporters](https://rentreporters.com) - Rent reporting to all three bureaus; signup fee plus monthly or annual plan.
+- [Self](https://www.self.inc) - Free basic rent reporting to the bureaus; premium plans add utilities.
+
 ## Lease Contract Review
 
 Read before you sign. AI reviewers and legal services that surface the clauses that matter. (Tip: general AI assistants like ChatGPT or Gemini also give a useful first pass when you paste your lease.)
 
+- [Agreemint](https://agreemint.ai) - AI lease audit for tenants: fees, red flags, and state-law checks. Free tier.
 - [LawDepot](https://www.lawdepot.com) - State-specific lease templates and related rental documents.
-- [Lease AI](https://leaseai.net) - Free AI lease analyzer that spots hidden fees and risky clauses.
-- [LeaseGuard.ai](https://leaseguard.ai) - AI lease review with a risk report for renters before signing.
-- [LeaseLenses](https://leaselenses.com) - AI lease review for renters that flags risky clauses, fees, and oddities in plain English.
 - [LegalZoom](https://www.legalzoom.com) - Legal plans and attorney review services, including lease agreements.
 - [Rocket Lawyer](https://www.rocketlawyer.com) - Document review and on-call attorneys for lease questions.
+- [TheLeaseCheck](https://theleasecheck.com) - Upload your lease for a 0-100 friendliness score and red flags; first lease free.
 
 ## Rent Market Data
 
@@ -149,7 +159,6 @@ Know the market before you negotiate: rent estimators and market reports.
 - [ApartmentAdvisor Market Reports](https://www.apartmentadvisor.com) - Metro-level rent reports and price-per-square-foot trend data.
 - [ApartmentList Rent Research](https://www.apartmentlist.com/research) - Monthly rent reports and year-over-year trends for major US metros.
 - [HUD Fair Market Rents](https://www.huduser.gov/portal/datasets/fmr.html) - Official fair market rent data by metro and bedroom count.
-- [RentDataNow](https://rentdatanow.com) - Rent price data for thousands of US cities and ZIP codes.
 - [Rentometer](https://www.rentometer.com) - Long-running rent estimate tool for a specific address or ZIP, with comps.
 - [Zillow Observed Rent Index](https://www.zillow.com/research/data/) - Downloadable market-level rent indices and research from Zillow.
 
@@ -171,8 +180,6 @@ Get the lights and Wi-Fi on before move-in day.
 - [BroadbandNow](https://broadbandnow.com) - ISP availability and real-price comparison by ZIP code.
 - [FCC Broadband Map](https://broadbandmap.fcc.gov) - The official US map of every internet provider and technology at an address.
 - [HighSpeedInternet.com](https://www.highspeedinternet.com) - Provider search with speeds, prices, and customer satisfaction surveys.
-- [InMyArea](https://www.inmyarea.com) - Internet, TV, and utility availability lookup for a new address.
-- [Utilities For My Home](https://utilitiesformyhome.com) - Moving utilities checklist covering transfer, cancel, and connect steps.
 
 ## Sublets & Short-Term
 
@@ -189,11 +196,11 @@ Between leases or testing a city: sublets, furnished month-to-month, and corpora
 
 Split the rent with someone you can actually live with.
 
-- [iRoomIt](https://www.iroomit.com) - Roommate matching with background-check integration.
 - [Roomies](https://www.roomies.com) - Free roommate and room-for-rent listings, no middleman fees.
 - [Roommates.com](https://www.roommates.com) - Profile-matching roommate search with identity verification options.
 - [Roomster](https://www.roomster.com) - Roommate and rental search with app-first matching and verified listings.
 - [SpareRoom](https://www.spareroom.com) - Roommate and room-rental search with a strong US big-city presence.
+- [Splitwise](https://www.splitwise.com) - Split rent, deposits, and shared-home expenses; the standard roommate ledger.
 
 ## Moving & Logistics
 
