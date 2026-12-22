@@ -70,7 +70,7 @@ Numbers before you fall in love with a block: demographics, crime statistics, an
 - [Census Bureau QuickFacts](https://www.census.gov/quickfacts/) - Authoritative population, income, and housing statistics down to county and city level.
 - [City-Data](http://www.city-data.com) - Deep city and ZIP-level statistics: crime, income, housing, and famously active local forums.
 - [CrimeScore](https://crimescore.io) - Neighborhood safety maps and crime reports with an API.
-- [Fless City Data](https://fless.io/city/arlington) - Public neighborhood pages with median rents, WalkRating scores, and POI data for 92 US cities across 18 states; no account needed. *(maintainer's project)*
+- [Fless City Data](https://fless.io/city/arlington) - Public neighborhood pages with median rents, WalkRating scores, and POI data for 93 US cities across 18 states; no account needed. *(maintainer's project)*
 - [NeighborhoodScout](https://www.neighborhoodscout.com) - Neighborhood-level crime rates, demographics, and school data for nearly every US address.
 - [Niche](https://www.niche.com/places-to-live/) - Grades for neighborhoods and cities from public data and resident reviews.
 - [SpotCrime](https://spotcrime.com) - Map-based incident reports from police logs, searchable by address.
